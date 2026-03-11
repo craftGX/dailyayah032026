@@ -1,42 +1,23 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  --vert-profond: #0a6c74;
+  --bleu-teal: #028090;
+  --vert-menthe: #00a896;
+  --vert-clair: #bbf7d0;
+  --bleu-clair: #dbeafe;
+  --cream: #f0f3bd;
+  --blanc-pure: #f8fafc;
+  --ombre: 0 20px 40px rgba(10, 108, 116, 0.15);
 }
 
 * {
-  box-sizing: border-box;
-  padding: 0;
   margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, var(--vert-clair) 0%, var(--bleu-clair) 100%);
+  min-height: 100vh;
+  color: var(--vert-profond);
 }
